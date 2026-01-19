@@ -1,0 +1,131 @@
+body {
+  background-image: url("../images/chicken-background.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  font-family: 'Josefin Sans', Arial, sans-serif;
+  color: #f7e30d;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+
+header {
+  text-align: left;
+  padding: 20px 10%;
+  color: #f4da13;
+} 
+
+h1, h2, h3 {
+  color: #f4da13;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #f4da13;
+  margin-top: 5px;
+}
+
+a {
+  color: #f4da13;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 10%;
+  background-color: transparent;
+}
+
+.left-column, .right-column {
+  flex: 1;
+  padding: 15px;
+  background-color: transparent;
+}
+
+.right-column {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 15px;
+}
+
+ul, ol {
+  margin: 0;
+  padding-left: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+figcaption {
+  font-style: italic;
+  color: #f4da13;
+  margin-top: 5px;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+  background-color: transparent;
+}
+
+legend {
+  font-weight: bold;
+  color: #f4da13;
+}
+
+input[type="text"] {
+  width: 80px;
+  padding: 4px;
+  margin: 5px;
+}
+
+input[type="radio"] {
+  margin-right: 5px;
+}
+
+footer {
+  background-color: transparent;
+  color: #f4da13;
+  padding: 15px 10%; 
+  font-size: 0.9em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ccc;
+}
+
+.text-brown {
+  color: #f4da13;
+}
+
+.titles-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 0 20%;
+  margin-top: 20px;
+}
+
+.ingredients-title {
+  grid-column: 1;
+}
+
+.directions-title {
+  grid-column: 2;
+}
